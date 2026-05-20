@@ -1,0 +1,11 @@
+# Biblioteca essencial para Visão Computacional (OpenCV)
+opencv-python
+
+# Biblioteca fundamental para operações numéricas e matrizes (Álgebra Linear)
+numpy
+
+# Biblioteca popular para manipulação de dados e análise (pode ser útil)
+pandas
+
+# Biblioteca para plotagem e visualização de dados (muito comum em projetos científicos)
+matplotlib
